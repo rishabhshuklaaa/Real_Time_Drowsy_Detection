@@ -1,0 +1,17 @@
+# Python virtual environment
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+
+# Runtime generated files
+drowsiness_log.db
+uploads/
+DEMO/
+
+# Large files and datasets
+training_data_TL/
+shape_predictor_68_face_landmarks.dat.bz2
